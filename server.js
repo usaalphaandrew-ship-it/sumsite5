@@ -123,11 +123,11 @@ const server = http.createServer(async (req, res) => {
       if (action === 'create') {
         const applicantPayload = JSON.stringify({
           externalUserId: userId,
-          sourceKey: "ailearning.host",
+          sourceKey: "ailearner.us",
           metadata: [
-            { key: "Source", value: "ailearning.host" },
-            { key: "InitiatedFrom", value: "https://ailearning.host/verifyss.html" },
-            { key: "Domain", value: "ailearning.host" },
+            { key: "Source", value: "ailearner.us" },
+            { key: "InitiatedFrom", value: "https://ailearner.us/verifyss.html" },
+            { key: "Domain", value: "ailearner.us" },
             { key: "Level", value: levelName }
           ]
         });

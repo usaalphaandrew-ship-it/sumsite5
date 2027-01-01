@@ -1,6 +1,6 @@
 /**
  * Cloudflare Pages Function: /api/token
- * Automatically served at: https://ailearning.host/api/token
+ * Automatically served at: https://ailearner.us/api/token
  * Runs 24/7 serverless on Cloudflare Edge with zero maintenance.
  */
 
